@@ -14,6 +14,10 @@ fees with auto receipts, and printable registration slips and student ID cards.
 
 Built with React, TypeScript, Vite and Supabase (Postgres), deployed on GitHub Pages.
 
+### [Gallenberg Homepage](https://github.com/github-dharmendra/Gallenberg)
+Standalone homepage design for Gallenberg PC, built with HTML and CSS.
+**Live:** https://github-dharmendra.github.io/Gallenberg/
+
 ## 🛠️ What I work with
 
 - **Frontend:** HTML, CSS, JavaScript, React, TypeScript, Vite
