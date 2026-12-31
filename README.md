@@ -28,3 +28,4 @@ Built with React, TypeScript, Vite and Supabase (Postgres), deployed on GitHub P
 ## 📫 Connect
 
 - GitHub: [@github-dharmendra](https://github.com/github-dharmendra)
+- LinkedIn: [Dharmendra Kumar](https://www.linkedin.com/in/dharmendrakumar-ai/)
